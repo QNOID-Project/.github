@@ -16,11 +16,11 @@ We run experiments on IBM Quantum hardware and publish the results with the soft
 
 ## Live cloud infrastructure
 
-QNOID Permanode and QNOID Trace now run on dedicated cloud infrastructure. View continuously recorded block and transaction-summary statistics and verified collection intelligence on dashboard v1.0.8.
+QNOID Permanode and QNOID Trace now run on dedicated cloud infrastructure. View continuously recorded block and transaction-summary statistics and verified collection intelligence on dashboard v1.0.9.
 
 - [Live Permanode](https://qnoid.org/permanode/)
 - [QNOID Trace](https://qnoid.org/parano1d/trace/)
-- [Dashboard v1.0.8 release notes](https://github.com/QNOID-Project/directory/tree/main/releases/dashboard-v1.0.8)
+- [Dashboard v1.0.9 release notes](https://github.com/QNOID-Project/directory/tree/main/releases/dashboard-v1.0.9)
 - [Cloud infrastructure release notes](https://github.com/QNOID-Project/directory/tree/main/releases/dashboard-v1.0.7)
 
 ## Featured research
